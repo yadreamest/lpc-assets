@@ -14,6 +14,15 @@ Media for SPARKCREATIVE-3804. Browser-ready trailers are hosted in the
 The `images/` directory contains the English and Arabic artwork at the sizes used by the landing pages.
 Recommendation posters and episode stills use the published Yango Play catalogue renditions.
 
+The `search/` HTML indices list 2,062 published titles per language from the
+[storefront sitemap](https://play.yango.com/sitemap.xml). Each result links to its localized title page.
+The images in `images/search/` are official Yango Play portrait thumbnails copied without re-encoding
+and deduplicated by content. LPC requests the index after a search starts and loads the thumbnails for
+the results it displays.
+
+The homepage artwork also includes pixel-identical WebP versions of selected PNGs and display-sized
+AVIF versions prepared from the original homepage collages and Arabic Yasmina artwork.
+
 ## Trailers by title
 
 - [Alam Eftiradi](https://raw.githubusercontent.com/yadreamest/lpc-assets/19bf707d7b55ef6eb2a8081529aaf4bb214f6b27/yango-play-alam-eftiradi/video/hero-trailer-wide-full.mp4)
