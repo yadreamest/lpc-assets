@@ -14,7 +14,7 @@ Media for SPARKCREATIVE-3804. Browser-ready trailers are hosted in the
 The `images/` directory contains the English and Arabic artwork at the sizes used by the landing pages.
 Recommendation posters and episode stills use the published Yango Play catalogue renditions.
 
-The `search/` HTML indices list 2,062 published titles per language from the
+The `search/` HTML indices list 2,058 titles per language from the
 [storefront sitemap](https://play.yango.com/sitemap.xml). Each result links to its localized title page.
 The images in `images/search/` are official Yango Play portrait thumbnails copied without re-encoding
 and deduplicated by content. LPC requests the index after a search starts and loads the thumbnails for
