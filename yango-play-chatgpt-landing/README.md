@@ -12,6 +12,7 @@ Media for SPARKCREATIVE-3804. Browser-ready trailers are hosted in the
 ## Artwork
 
 The `images/` directory contains the English and Arabic artwork at the sizes used by the landing pages.
+Recommendation posters and episode stills use the published Yango Play catalogue renditions.
 
 ## Trailers by title
 
