@@ -14,11 +14,10 @@ Media for SPARKCREATIVE-3804. Browser-ready trailers are hosted in the
 The `images/` directory contains the English and Arabic artwork at the sizes used by the landing pages.
 Recommendation posters and episode stills use the published Yango Play catalogue renditions.
 
-The `search/` HTML indices list 2,058 titles per language from the
+The `search/` indices list 2,058 titles per language from the
 [storefront sitemap](https://play.yango.com/sitemap.xml). Each result links to its localized title page.
 The images in `images/search/` are official Yango Play portrait thumbnails copied without re-encoding
-and deduplicated by content. LPC requests the index after a search starts and loads the thumbnails for
-the results it displays.
+and deduplicated by content. The LPC build embeds the search records and uses the published thumbnails.
 
 The homepage artwork also includes pixel-identical WebP versions of selected PNGs and display-sized
 AVIF versions prepared from the original homepage collages and Arabic Yasmina artwork.
@@ -66,3 +65,10 @@ The browser images in `images/sections` are the original public still artwork
 used by the Yango Music and Yango Play pages. The folders contain the app mockup
 and player artwork, the channel logos and hero art, and the localized promo-code
 backgrounds and cards. Responsive variants retain their original bytes.
+
+The [music video release](https://github.com/yadreamest/lpc-assets/releases/tag/3804-chatgpt-music-v1)
+contains the original AV1 and MP4 variants used by the five Music scenes. The five files
+were copied from the public Yango Music page without re-encoding.
+
+The [Top 10 render-ready SVG files](https://github.com/yadreamest/lpc-assets/tree/604639b3128ce04a0d347099c44383a9b129dba8/yango-play-chatgpt-landing/images/top-10)
+preserve the catalogue vectors with their masks already in the visible frame.
