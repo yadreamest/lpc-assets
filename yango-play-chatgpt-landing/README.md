@@ -59,3 +59,10 @@ AVIF versions prepared from the original homepage collages and Arabic Yasmina ar
 The producer-supplied 4K files remain in the release. The landing links above use verified web encodes for the five 4K titles.
 
 Fifteen trailer files were remuxed for fast start, with their original audio and video streams preserved. The clean short El Gawahergy cut remains in the release alongside the full web trailer.
+
+## Artwork for the Music, Live TV and promo-code sections
+
+The browser images in `images/sections` are the original public still artwork
+used by the Yango Music and Yango Play pages. The folders contain the app mockup
+and player artwork, the channel logos and hero art, and the localized promo-code
+backgrounds and cards. Responsive variants retain their original bytes.
