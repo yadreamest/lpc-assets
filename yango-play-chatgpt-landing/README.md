@@ -19,6 +19,11 @@ The `search/` indices list 2,058 titles per language from the
 The images in `images/search/` are official Yango Play portrait thumbnails copied without re-encoding
 and deduplicated by content. The LPC build embeds the search records and uses the published thumbnails.
 
+The December 15 build embeds 2,064 search records per language and opens search
+results in the shared title dialog inside LPC. Its catalogue artwork is in
+`images/catalog/`. The `fonts/` directory contains the original font files used by
+the Yango Play and Yango Music sections, deduplicated by content.
+
 The homepage artwork also includes pixel-identical WebP versions of selected PNGs and display-sized
 AVIF versions prepared from the original homepage collages and Arabic Yasmina artwork.
 
@@ -58,6 +63,11 @@ AVIF versions prepared from the original homepage collages and Arabic Yasmina ar
 The producer-supplied 4K files remain in the release. The landing links above use verified web encodes for the five 4K titles.
 
 Fifteen trailer files were remuxed for fast start, with their original audio and video streams preserved. The clean short El Gawahergy cut remains in the release alongside the full web trailer.
+
+Catalogue files in the release named `source-*.mp4` retain the bytes of their
+published Yango Play trailers. `optimized-*.mp4` files keep the original frame
+size, duration and audio stream. The fast-start Fakhr El Delta encode retains
+3840 × 2160 at 25 fps and the original audio stream.
 
 ## Artwork for the Music, Live TV and promo-code sections
 
