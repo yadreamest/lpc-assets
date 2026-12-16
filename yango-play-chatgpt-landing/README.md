@@ -69,16 +69,11 @@ published Yango Play trailers. `optimized-*.mp4` files keep the original frame
 size, duration and audio stream. The fast-start Fakhr El Delta encode retains
 3840 × 2160 at 25 fps and the original audio stream.
 
-## Artwork for the Music, Live TV and promo-code sections
+## Artwork for the homepage TV and music features
 
-The browser images in `images/sections` are the original public still artwork
-used by the Yango Music and Yango Play pages. The folders contain the app mockup
-and player artwork, the channel logos and hero art, and the localized promo-code
-backgrounds and cards. Responsive variants retain their original bytes.
-
-The [music video release](https://github.com/yadreamest/lpc-assets/releases/tag/3804-chatgpt-music-v1)
-contains the original AV1 and MP4 variants used by the five Music scenes. The five files
-were copied from the public Yango Music page without re-encoding.
+The homepage keeps the original responsive TV artwork and localized playlist
+covers. The production files are referenced by the two LPC pages for this
+project.
 
 The [Top 10 render-ready SVG files](https://github.com/yadreamest/lpc-assets/tree/604639b3128ce04a0d347099c44383a9b129dba8/yango-play-chatgpt-landing/images/top-10)
 preserve the catalogue vectors with their masks already in the visible frame.
